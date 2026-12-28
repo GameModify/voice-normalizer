@@ -8,9 +8,9 @@
     <a href="https://github.com/GameModify/voice-normalizer/issues/new">Сообщить о проблеме</a>
   </p>
   <p>
-    <img alt="Плагин BetterDiscord" src="https://img.shields.io/badge/BetterDiscord-plugin-5865f2?style=flat-square" />
-    <a href="https://github.com/GameModify/voice-normalizer/releases/latest"><img alt="Последняя версия" src="https://img.shields.io/github/v/release/GameModify/voice-normalizer?style=flat-square&amp;label=release" /></a>
-    <a href="./LICENSE"><img alt="Лицензия MIT" src="https://img.shields.io/badge/license-MIT-8e77ff?style=flat-square" /></a>
+    <a href="https://betterdiscord.app/"><img alt="BetterDiscord Plugin" src="docs/badges/betterdiscord.svg" /></a>
+    <a href="https://github.com/GameModify/voice-normalizer/releases/tag/v1.4.0"><img alt="Release v1.4.0" src="docs/badges/release.svg" /></a>
+    <a href="LICENSE"><img alt="License MIT" src="docs/badges/license.svg" /></a>
   </p>
   <p><strong>Русский</strong> · <a href="./README.en.md">English</a></p>
 </div>

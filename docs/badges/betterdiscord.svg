@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="169" height="24" role="img" aria-label="BetterDiscord Plugin">
+  <title>BetterDiscord Plugin</title>
+  <rect width="119" height="24" fill="#222b36"/>
+  <rect x="119" width="50" height="24" fill="#5157cc"/>
+  <g transform="translate(7 4)"><path fill="#82aaff" d="M1 1h6a4 4 0 0 1 2.6 7A4 4 0 0 1 7 15H1V9h3v3h3a1.25 1.25 0 0 0 0-2.5H5v-3h2A1.25 1.25 0 0 0 7 4H4v2H1z"/><path fill="#fff" d="M10 1a7.4 7.4 0 0 1 0 14l2-4a5 5 0 0 0 0-6z"/></g>
+  <g fill="#fff" font-family="Verdana, DejaVu Sans, sans-serif" font-size="12">
+    <text x="29" y="16">BetterDiscord</text>
+    <text x="144" y="16" text-anchor="middle">Plugin</text>
+  </g>
+</svg>
